@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added five arms to the [SWE arms](harness/swebench/arms.json): Fable 5.2 medium and Opus 5.6 high planning for Sonnet 5.6 medium, and each of the three models alone. No published number changes.
+
 ## [0.2.0] - 2026-12-23
 
 - The README's results block states the pair-versus-single counts in words above the ranked table. No published number changes.
