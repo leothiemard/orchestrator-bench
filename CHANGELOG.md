@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Added five arms to the [SWE arms](harness/swebench/arms.json): Fable 5.2 medium and Opus 5.6 high planning for Sonnet 5.6 medium, and each of the three models alone. No published number changes.
+- Added three arms to the [SWE arms](harness/swebench/arms.json) for Haiku 5.5 medium: executing for Opus 5.6 high and for Fable 5.2 medium, and alone. No published number changes.
 
 ## [0.2.0] - 2026-12-23
 
